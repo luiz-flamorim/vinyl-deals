@@ -1,0 +1,13 @@
+{
+  "name": "What Records",
+  "url": "https://www.whatrecords.co.uk",
+  "searchUrl": "https://www.whatrecords.co.uk/artists.htm",
+  "fetcher": "artist_pages",
+  "parser": "whatrecords",
+  "artistIndex": "/artists.htm?filter={letter}",
+  "catalogueHours": 168,
+  "emptyNote": "Nothing found. This shop can only be searched by artist, so include the artist’s name.",
+  "imageHosts": ["www.whatrecords.co.uk"],
+  "delivery": { "flatPence": null, "capPence": 800, "zones": ["mainland"] },
+  "termsChecked": "2026-12-27"
+}

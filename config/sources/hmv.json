@@ -1,0 +1,13 @@
+{
+  "name": "HMV",
+  "url": "https://hmv.com",
+  "searchUrl": "https://hmv.com/search?searchtext={query}",
+  "fetcher": "manual",
+  "note": "Its terms ban automated access.",
+  "delivery": {
+    "flatPence": 299,
+    "freeFrom": { "pence": 2500, "inclusive": true },
+    "zones": ["mainland"]
+  },
+  "termsChecked": "2026-12-26"
+}

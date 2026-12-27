@@ -1,0 +1,15 @@
+{
+  "name": "Flashback",
+  "url": "https://flashback.co.uk",
+  "searchUrl": "https://flashback.co.uk/search?type=product&q={query}",
+  "fetcher": "shopify",
+  "parser": "flashback",
+  "searchSuffix": "new lp",
+  "imageHosts": ["cdn.shopify.com"],
+  "delivery": {
+    "flatPence": null,
+    "freeFrom": { "pence": 10000, "inclusive": false },
+    "zones": ["mainland", "highlandsIslands", "northernIreland"]
+  },
+  "termsChecked": "2026-12-26"
+}

@@ -1,0 +1,12 @@
+{
+  "name": "Raven Records",
+  "url": "https://ravenrecordshop.com",
+  "searchUrl": "https://ravenrecordshop.com/?post_type=product&s={query}",
+  "fetcher": "woocommerce",
+  "parser": "raven",
+  "categoryId": 25,
+  "catalogueHours": 24,
+  "imageHosts": ["ravenrecordshop.com"],
+  "delivery": { "flatPence": null, "zones": ["mainland"] },
+  "termsChecked": "2026-12-26"
+}

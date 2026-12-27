@@ -1,0 +1,25 @@
+# Personal: your records, prices, covers, postcode and backups
+data/
+
+# Created on each computer when the app first runs
+.venv/
+.runtime/
+__pycache__/
+*.pyc
+
+# Claude Code: instructions, settings and temporary files
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.mcp.json
+
+# Mac and editor files
+.DS_Store
+.vscode/
+.idea/
+*.log
+*.tmp
+
+# Secrets, in case any are ever added
+.env
+.env.*

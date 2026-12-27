@@ -1,0 +1,29 @@
+{
+  "appName": "Vinyl Deals",
+  "userName": "Alex",
+  "port": 4173,
+  "repository": "luiz-flamorim/vinyl-deals",
+  "postcode": "",
+  "formats": ["vinyl"],
+  "sources": ["flashback", "raven", "rarewaves", "hmv", "whatrecords", "roughtrade"],
+  "requests": {
+    "userAgent": "VinylDeals (personal, non-commercial price comparison)",
+    "secondsBetweenRequests": 5,
+    "timeoutSeconds": 25,
+    "maxTries": 3,
+    "firstRetrySeconds": 60,
+    "hosts": {
+      "www.whatrecords.co.uk": { "secondsBetweenRequests": 2 },
+      "musicbrainz.org": { "secondsBetweenRequests": 2, "firstRetrySeconds": 2, "maxTries": 7 }
+    }
+  },
+  "covers": { "enabled": true, "goodWidth": 600 },
+  "searchCacheMinutes": 15,
+  "minutesBetweenUpdates": 15,
+  "zones": {
+    "northernIreland": ["BT"],
+    "channelIslands": ["JE", "GY"],
+    "isleOfMan": ["IM"],
+    "highlandsIslands": ["HS", "ZE", "KW", "IV", "PA20-78", "PH17-50", "KA27-28"]
+  }
+}

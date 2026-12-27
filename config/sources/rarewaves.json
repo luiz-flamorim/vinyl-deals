@@ -1,0 +1,13 @@
+{
+  "name": "Rarewaves",
+  "url": "https://www.rarewaves.com",
+  "searchUrl": "https://www.rarewaves.com/search?q={query}",
+  "fetcher": "manual",
+  "note": "Its terms ban automated access.",
+  "delivery": {
+    "flatPence": null,
+    "freeFrom": { "pence": 1000, "inclusive": false },
+    "zones": ["mainland"]
+  },
+  "termsChecked": "2026-12-26"
+}

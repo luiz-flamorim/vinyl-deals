@@ -1,0 +1,9 @@
+{
+  "name": "Rough Trade",
+  "url": "https://www.roughtrade.com",
+  "searchUrl": "https://www.roughtrade.com/en-gb/search?q={query}",
+  "fetcher": "manual",
+  "note": "Its site refuses automated access.",
+  "delivery": { "flatPence": null, "zones": ["mainland"] },
+  "termsChecked": "2026-12-27"
+}

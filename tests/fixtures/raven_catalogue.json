@@ -1,0 +1,168 @@
+[
+ {
+  "id": 33238,
+  "name": "ALLIED WITH THE ENEMY (SIGNED)",
+  "permalink": "https://ravenrecordshop.com/product/allied-with-the-enemy-preorder/",
+  "description": "UK Thrash veterans XENTRIX return",
+  "short_description": "<p>LIMITED EDITION BLOOD RED SKIES VINYL LP (SIGNED) / MARBLE VINYL LP (NOT SIGNED) / LIMITED EDITION CD (SIGNED) / LIMITED EDITION BLOOD RED SKIES VINYL LP (NOT SIGNED) / CD (NOT SIGNED)</p>\n</p>\n<p>Signed at Raven Records on Saturday 28th November&nbsp;</p>",
+  "images": [
+   {
+    "src": "https://ravenrecordshop.com/wp-content/uploads/2026/11/9c1e843c-93c3-4121-a675-5d21ba2a9374.jpg"
+   }
+  ],
+  "variations": [
+   {
+    "id": 33239,
+    "attributes": [
+     {
+      "name": "Format",
+      "value": "LIMITED EDITION BLOOD RED SKIES VINYL LP (SIGNED)"
+     }
+    ]
+   },
+   {
+    "id": 35656,
+    "attributes": [
+     {
+      "name": "Format",
+      "value": "(NOT SIGNED) MARBLE VINYL LP"
+     }
+    ]
+   },
+   {
+    "id": 35657,
+    "attributes": [
+     {
+      "name": "Format",
+      "value": "(NOT SIGNED) LIMITED EDITION CD"
+     }
+    ]
+   }
+  ],
+  "categories": [
+   {
+    "id": 566,
+    "name": "CDs",
+    "slug": "heavy-metal-cds",
+    "link": "https://ravenrecordshop.com/product-category/heavy-metal-cds/"
+   },
+   {
+    "id": 779,
+    "name": "Signed",
+    "slug": "signed-vinyl",
+    "link": "https://ravenrecordshop.com/product-category/signed-vinyl/"
+   },
+   {
+    "id": 25,
+    "name": "Vinyl",
+    "slug": "heavy-metal-vinyl",
+    "link": "https://ravenrecordshop.com/product-category/heavy-metal-vinyl/"
+   }
+  ]
+ },
+ {
+  "id": 35637,
+  "name": "IMMORTALIS",
+  "permalink": "https://ravenrecordshop.com/product/immortalis/",
+  "description": "",
+  "short_description": "<p>MARBLE VINYL LP / CD</p>",
+  "images": [
+   {
+    "src": "https://ravenrecordshop.com/wp-content/uploads/2026/12/e9ce75df-58fa-4c13-af22-365472027103.jpg"
+   }
+  ],
+  "variations": [
+   {
+    "id": 35638,
+    "attributes": [
+     {
+      "name": "Format",
+      "value": "CD"
+     }
+    ]
+   }
+  ],
+  "categories": [
+   {
+    "id": 566,
+    "name": "CDs",
+    "slug": "heavy-metal-cds",
+    "link": "https://ravenrecordshop.com/product-category/heavy-metal-cds/"
+   },
+   {
+    "id": 25,
+    "name": "Vinyl",
+    "slug": "heavy-metal-vinyl",
+    "link": "https://ravenrecordshop.com/product-category/heavy-metal-vinyl/"
+   }
+  ]
+ },
+ {
+  "id": 35627,
+  "name": "THE VOID OF TIME",
+  "permalink": "https://ravenrecordshop.com/product/the-void-of-time/",
+  "description": "",
+  "short_description": "<p><span>Transparent Marbled Blue &amp; Black LP</span></p>",
+  "images": [
+   {
+    "src": "https://ravenrecordshop.com/wp-content/uploads/2026/12/27aae48a-a9a2-412b-892e-aeb49fd0f5df.jpg"
+   }
+  ],
+  "variations": [
+   {
+    "id": 35628,
+    "attributes": [
+     {
+      "name": "Format",
+      "value": "Transparent Marbled Blue & Black LP"
+     }
+    ]
+   }
+  ],
+  "categories": [
+   {
+    "id": 25,
+    "name": "Vinyl",
+    "slug": "heavy-metal-vinyl",
+    "link": "https://ravenrecordshop.com/product-category/heavy-metal-vinyl/"
+   }
+  ]
+ },
+ {
+  "id": 2004,
+  "name": "FROM MARS TO SIRIUS",
+  "permalink": "https://ravenrecordshop.com/product/from-mars-to-sirius/",
+  "description": "",
+  "short_description": "<p>ZOETROPE PICTURE DISC / VINYL / CD</p>",
+  "images": [
+   {
+    "src": "https://ravenrecordshop.com/wp-content/uploads/2023/11/image-841.jpg"
+   }
+  ],
+  "variations": [
+   {
+    "id": 34924,
+    "attributes": [
+     {
+      "name": "Format",
+      "value": "CD"
+     }
+    ]
+   }
+  ],
+  "categories": [
+   {
+    "id": 566,
+    "name": "CDs",
+    "slug": "heavy-metal-cds",
+    "link": "https://ravenrecordshop.com/product-category/heavy-metal-cds/"
+   },
+   {
+    "id": 25,
+    "name": "Vinyl",
+    "slug": "heavy-metal-vinyl",
+    "link": "https://ravenrecordshop.com/product-category/heavy-metal-vinyl/"
+   }
+  ]
+ }
+]
