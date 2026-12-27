@@ -54,14 +54,35 @@ Open it from your shelf, click **Find at other shops**, and choose **Same pressi
 - **The first search takes longer**, up to about two minutes, because the app fetches the shops' lists.
 - **Covers can get sharper later.** The app looks for a larger one in the background and may need a few tries.
 - Always check the price on the shop's own page before you buy.
+<details>
+<summary><b>Shops and sources</b></summary>
 
-## Get a new version
+**Checked by the app**
 
-When there's a new version, a white **Get version** button appears at the top of the app. Click it and wait a few seconds. The app restarts by itself, and your records stay where they are.
+| Shop | What it collects |
+|---|---|
+| [Flashback](https://flashback.co.uk) | Price, stock, cover, artist, title, label, catalogue number, pressing, country and year |
+| [Raven Records](https://ravenrecordshop.com) | Price, stock, cover, title and pressing. It doesn't name the artist or label |
+| [What Records](https://www.whatrecords.co.uk) | Price, stock, cover, artist, title, label, pressing and release date |
 
-To check by hand, click the cog, then **Check for a new version**.
+"Pressing" means the format, number of discs, colour and edition, when the shop gives them.
 
-Everything you've saved is in the folder called **data**. Before each update, the app keeps a copy of it.
+**Checked by you**
+
+| Shop | What the app keeps |
+|---|---|
+| [HMV](https://hmv.com), [Rarewaves](https://www.rarewaves.com), [Rough Trade](https://www.roughtrade.com) | Only the price and link you type in. The app never reads these sites |
+
+**Extra details**
+
+| Source | What it collects |
+|---|---|
+| [MusicBrainz](https://musicbrainz.org) | The artist's name, when a shop doesn't give it |
+| [Cover Art Archive](https://coverartarchive.org) | A larger cover, when the shop's is small |
+
+The app reads slowly, one page at a time from each site. Your postcode is never sent to any of them.
+
+</details>
 
 ## Troubleshooting
 
@@ -72,7 +93,6 @@ Everything you've saved is in the folder called **data**. Before each update, th
 | "A instalação não funcionou" | Check your internet connection, then start it again |
 | "This version was kept" during an update | Nothing was lost. Tell the person who sent you the app |
 | The browser didn't open | Go to http://localhost:4173 |
-
 
 
 <details>
