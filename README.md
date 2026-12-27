@@ -1,10 +1,30 @@
 # Vinyl Deals
 
-Search UK record shops for new vinyl, keep the records you want on a shelf, and see when the price drops.
+**A gift for a friend who loves vinyl.**
 
-It runs on your own Mac. Your records stay on your computer, and there is no account to create.
+Finding a record is the fun part. Checking shop after shop to see who has it cheapest isn't. Vinyl Deals does that part: it searches UK record shops for new vinyl, keeps the records you want on a shelf of covers, and tells you when the price drops below what you'd like to pay.
 
-## Install it (once)
+It runs on your own Mac. There's no account to create, and your records stay on your computer. It's a small personal project: nothing is sold here, and no shop is involved.
+
+## Contents
+
+- [Install](#install)
+- [Use](#use)
+  - [Open and close](#open-and-close)
+  - [Follow your records](#follow-your-records)
+  - [The same record in two shops](#the-same-record-in-two-shops)
+  - [Shops you check by hand](#shops-you-check-by-hand)
+- [Good to know](#good-to-know)
+- [Get a new version](#get-a-new-version)
+- [If something goes wrong](#if-something-goes-wrong)
+- [For developers](#for-developers)
+
+## Install
+
+You only do this once.
+
+<details>
+<summary><b>Show the steps</b></summary>
 
 1. On this page, click the green **Code** button, then **Download ZIP**.
 2. Open the ZIP in your Downloads folder. You get a folder with the app inside.
@@ -20,13 +40,17 @@ It runs on your own Mac. Your records stay on your computer, and there is no acc
 
 The first start needs the internet and can take a minute or two. After that it's quick.
 
-## Open and close it
+</details>
+
+## Use
+
+### Open and close
 
 - **Open:** double-click **Start Vinyl Deals**. A window with text (in Portuguese) appears, then the app opens in your browser.
 - **Keep the text window open** while you use the app.
 - **Close:** close the text window. If your Mac asks, choose **Terminate**.
 
-## Use it
+### Follow your records
 
 1. **Set your postcode.** Click the cog at the top right. If you know what a shop charges for delivery, add that too.
 2. **Search** for an artist or album, then click **Follow** on the one you want.
@@ -35,7 +59,11 @@ The first start needs the internet and can take a minute or two. After that it's
 5. Click the cog, then **Update now**, whenever you want fresh prices. Once a day is plenty.
 6. A **red dot** on a cover means the price fell below your limit. Click the bell at the top right to see it and mark it as read.
 
-**Is the same record in two shops?** Open it from your shelf, click **Find at other shops**, and choose **Same pressing** next to the match. Check the colour and number of discs first.
+### The same record in two shops
+
+Open it from your shelf, click **Find at other shops**, and choose **Same pressing** next to the match. Check the colour and number of discs first.
+
+### Shops you check by hand
 
 **HMV, Rarewaves and Rough Trade** don't allow apps to check their prices. The search page links to them, and you can type in a price you find under **Add a price by hand**.
 
@@ -59,6 +87,9 @@ Everything you've saved is in the folder called **data**. Before each update, th
 
 ## If something goes wrong
 
+<details>
+<summary><b>Show messages and fixes</b></summary>
+
 | What you see | What to do |
 |---|---|
 | "The app is not running" | Double-click **Start Vinyl Deals** again |
@@ -67,9 +98,12 @@ Everything you've saved is in the folder called **data**. Before each update, th
 | "This version was kept" during an update | Nothing was lost. Tell the person who sent you the app |
 | The browser didn't open | Go to http://localhost:4173 |
 
----
+</details>
 
 ## For developers
+
+<details>
+<summary><b>Show how it works, and how to add a shop or publish a version</b></summary>
 
 Python 3.9 or later, standard library only. For personal, non-commercial use.
 
@@ -90,30 +124,11 @@ Python 3.9 or later, standard library only. For personal, non-commercial use.
 
 **Publish a new version:** change `VERSION` and `CHANGELOG.md`, commit, then tag and push it. The tag must match `VERSION`, with a `v` in front:
 
-    git tag v1.2.0
+    git tag v1.4.0
     git push origin main --tags
 
 The app looks for tags in the repo named in `config/config.json` (`repository`).
 
 **Add a shop:** read its terms and `robots.txt`, and note the result in `docs/sources.md`. Then add `config/sources/<shop>.json` and a parser, and list the shop in `config/config.json`.
 
-### To do
-
-- [x] Work on the look and feel
-- [ ] Animations
-
-**New sources.** Check each one's terms and `robots.txt` before building it.
-
-Shops, for prices:
-
-- [x] What Records
-- [ ] Rough Trade: prices are typed in by hand because its site refuses automated access. Ask for permission
-- [ ] Rarewaves: prices are typed in by hand because its terms ban scraping. Ask for permission
-- [ ] HMV: prices are typed in by hand because its terms ban scraping. Ask for permission or a product feed
-
-Record details and larger covers, not prices:
-
-- [x] MusicBrainz and the Cover Art Archive
-- [ ] Discogs: its API terms page couldn't be opened by a script. Read it by hand first. Don't use its marketplace prices
-
-Ruled out for covers: Deezer (bans local copies) and Apple/iTunes (artwork only for promoting its store).
+</details>
