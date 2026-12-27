@@ -6,43 +6,21 @@ Finding a record is the fun part. Checking shop after shop to see who has it che
 
 It runs on your own Mac. There's no account to create, and your records stay on your computer. It's a small personal project: nothing is sold here, and no shop is involved.
 
-## Contents
+## Use
 
-- [Install](#install)
-- [Use](#use)
-  - [Open and close](#open-and-close)
-  - [Follow your records](#follow-your-records)
-  - [The same record in two shops](#the-same-record-in-two-shops)
-  - [Shops you check by hand](#shops-you-check-by-hand)
-- [Good to know](#good-to-know)
-- [Get a new version](#get-a-new-version)
-- [If something goes wrong](#if-something-goes-wrong)
-- [For developers](#for-developers)
-
-## Install
-
-You only do this once.
-
-<details>
-<summary><b>Show the steps</b></summary>
+### Install
 
 1. On this page, click the green **Code** button, then **Download ZIP**.
 2. Open the ZIP in your Downloads folder. You get a folder with the app inside.
 3. Move that folder somewhere you'll keep it, such as **Documents**.
 4. Open the folder and double-click **Start Vinyl Deals**.
-
-**Your Mac will block it the first time**, because it didn't come from the App Store. This is expected:
-
-1. Close the warning. Don't move the file to the Bin.
-2. Open **System Settings**, then **Privacy & Security**.
-3. Scroll down to the message about "Start Vinyl Deals" and click **Open Anyway**.
-4. Confirm. You only do this once.
+5. **Your Mac will block it the first time**, because it didn't come from the App Store. This is expected:
+    1. Close the warning. Don't move the file to the Bin.
+    2. Open **System Settings**, then **Privacy & Security**.
+    3. Scroll down to the message about "Start Vinyl Deals" and click **Open Anyway**.
+    4. Confirm. You only do this once.
 
 The first start needs the internet and can take a minute or two. After that it's quick.
-
-</details>
-
-## Use
 
 ### Open and close
 
@@ -85,10 +63,7 @@ To check by hand, click the cog, then **Check for a new version**.
 
 Everything you've saved is in the folder called **data**. Before each update, the app keeps a copy of it.
 
-## If something goes wrong
-
-<details>
-<summary><b>Show messages and fixes</b></summary>
+## Troubleshooting
 
 | What you see | What to do |
 |---|---|
@@ -98,12 +73,10 @@ Everything you've saved is in the folder called **data**. Before each update, th
 | "This version was kept" during an update | Nothing was lost. Tell the person who sent you the app |
 | The browser didn't open | Go to http://localhost:4173 |
 
-</details>
 
-## For developers
 
 <details>
-<summary><b>Show how it works, and how to add a shop or publish a version</b></summary>
+<summary><b>For developers</b></summary>
 
 Python 3.9 or later, standard library only. For personal, non-commercial use.
 
